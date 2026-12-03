@@ -500,8 +500,8 @@ Possible future enhancements include:
 
 ## Author
 
-**Himanshu Verma**
+**Sanjay Kumar**
 
 Aspiring Data Analyst | Data Scientist | AI/ML Enthusiast
 
-GitHub: [Enverque](https://github.com/Enverque)
+GitHub: [Enverque](https://github.com/sanjay-9114)
